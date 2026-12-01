@@ -7,7 +7,7 @@ Deterministic: the same line every run. Standard library only, no network.
 
 import os
 
-LINE = "Pickles in a milkshake work because the brine slices through the sweet, the crunch fights the cream, and the fight ends in a handshake \u2014 salty, cold, and weirdly right."
+LINE = "Pickles in a milkshake work because the brine cuts the sweet, the crunch fights the cream, and by the last sip they've signed a peace treaty \u2014 salty, cold, and weirdly right."
 
 
 def main() -> None:
